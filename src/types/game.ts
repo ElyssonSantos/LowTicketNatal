@@ -73,7 +73,13 @@ export type BingoSymbolId =
   | 'sino'
   | 'estrela'
   | 'bengala'
-  | 'presente';
+  | 'presente'
+  | 'presepio'
+  | 'coroa'
+  | 'peru'
+  | 'taca'
+  | 'castical'
+  | 'sino_igreja';
 
 export interface BingoSymbol {
   id: BingoSymbolId;
