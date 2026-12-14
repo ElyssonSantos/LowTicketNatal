@@ -166,7 +166,7 @@ export const BingoGame: React.FC<BingoGameProps> = ({
               <span className="tabular-nums">
                 {remainingCount > 0
                   ? `Sortear símbolo (${remainingCount} restantes)`
-                  : 'Todos os 30 símbolos sorteados'}
+                  : 'Todos os 24 símbolos sorteados'}
               </span>
             </button>
 

@@ -41,7 +41,7 @@ export const GAMES_CATALOG: GameCatalogItem[] = [
     id: 'bingo',
     title: 'Bingo Natalino',
     subtitle: 'Sorteio ao vivo e conferência das cartelas',
-    badge: 'Cartelas 01 a 20',
-    rulesSummary: 'Sorteie os 30 símbolos e confira linha, coluna ou diagonal.',
+    badge: 'Cartelas 01 a 12',
+    rulesSummary: 'Sorteie os 24 símbolos e confira linha, coluna ou diagonal.',
   },
 ];
